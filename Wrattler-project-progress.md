@@ -1,5 +1,10 @@
 # Monthly progress updates
 
+## October 2019
+* **AI assistants [aia]** - working on paper submission for the ICDE conference about AI assistants
+* **AI assistants [aia]** - adapted Datadiff to work as an interactive AI assistant; adapted CleverCSV to work as an interactive AI assistant; work in progress on adapting other AI assistants, especially ptype and ColNet.
+* **Case studies [use]** - started working with a new data scientist in the team to adapt analysis of beauty of places, previously done in the Turing, to work in Wrattler
+
 ## September 2019
 * **AI assistants [aia]** - initial work on integrating AI assistants into Wrattler, building a simple "outlier detector" assistant as an example and creating easy to use stdin/stdout API for assistants
 * **Binder integration [hosting]** - Support for specifying locations of langauge runtimes and data store in order to support Binder/SageMaker proxies, exploring options for hosting using Binder 
