@@ -1,5 +1,12 @@
 # Monthly progress updates
 
+## November 2019 
+* **Initial web page [docs]** - created a minimal template for a web page at www.wrattler.org
+* **Dependency graph visualizer [graph]** - expose graph to JS cells & create minimal graph visualizer
+* **Testing and fixes [imports]** - support loading JS files and a number of stability improvements
+* **Scenic analysis [use]** - working with a Turing data scientist on scenic analysis case study
+* **BinderHub deployment [hosting]** - finally get the BinderHub deployment to work properly!
+
 ## October 2019
 * **AI assistants [aia]** - working on paper submission for the ICDE conference about AI assistants
 * **AI assistants [aia]** - adapted Datadiff to work as an interactive AI assistant; adapted CleverCSV to work as an interactive AI assistant; work in progress on adapting other AI assistants, especially ptype and ColNet.
