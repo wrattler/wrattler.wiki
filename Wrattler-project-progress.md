@@ -1,5 +1,10 @@
 # Monthly progress updates
 
+## December 2019
+* **Interactive data editor [use]** - prototyping editor for manual data tweaks to support a use case
+* **Transparent data visualizations [langs]** - integrating work on transparent data visualization language (Fluid project)
+* **Docker improvements [hosting]** - improve Docker scripts for easier local testing of Wrattler
+
 ## November 2019 
 * **Initial web page [docs]** - created a minimal template for a web page at www.wrattler.org
 * **Dependency graph visualizer [graph]** - expose graph to JS cells & create minimal graph visualizer
