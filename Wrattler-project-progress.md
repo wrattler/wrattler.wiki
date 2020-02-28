@@ -1,5 +1,16 @@
 # Monthly progress updates
 
+## February 2020
+* **Binder improvements [hosting]** - Use Dockerfile to launch Wrattler more reliably in Binder
+* **AI assistants [aia]** - Supporting AI assistants in Binder-hosted Wrattler 
+* **AI assistants [aia]** - Revised AI assistants paper submitted to KDD
+* **Improvements [use]** - Numerous improvements in AI assistants usability
+
+## January 2020
+* **Transparent data visualizations [langs]** - Data visualizations with automatic linking 
+* **Improvements [use]** - Improvements to support data viz in Turing paper analysis
+* **Transparent data visualizations [langs]** - Further work on integrating Fluid into Wrattler 
+
 ## December 2019
 * **Interactive data editor [use]** - prototyping editor for manual data tweaks to support a use case
 * **Transparent data visualizations [langs]** - integrating work on transparent data visualization language (Fluid project)
